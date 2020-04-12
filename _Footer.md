@@ -5,7 +5,7 @@ Database for image recognition: https://drive.google.com/drive/folders/1CTDGt0_C
 Car (mechanics):
 * Based on Lego Mindstorms EV3 (thanks to #BuildStuffLT and ‪#‎LightConversion‬) with Expansion set (and some additional parts).
 * Front axle with deferential and steering gear.
-* Tow speed gearbox thanks to: https://www.youtube.com/watch?v=UdaPYPFLkqY
+* Two speed gearbox thanks to: https://www.youtube.com/watch?v=UdaPYPFLkqY
 
 Running on Raspberry PI Zero W with Camera. 
 
